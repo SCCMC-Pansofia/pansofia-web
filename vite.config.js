@@ -3,7 +3,7 @@ import { defineConfig } from 'vite'
 
 // https://vite.dev/config/
 export default defineConfig({
-  base: '/testejuro/', // <-- Adicione esta linha com o nome exato do seu repositório
+  base: '/pansofia-web/', // <-- Adicione esta linha com o nome exato do seu repositório
   devtools: {
     // Remove this `apply` property to enable devtools for build as well
     apply: 'serve',
