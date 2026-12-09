@@ -2,12 +2,96 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>teste</title>
+    <title>Vanilla JavaScript + Vite</title>
   </head>
   <body>
-    <div id="app"></div>
+    <main id="app">
+      <section id="center">
+        <div class="hero">
+          <img src="./src/assets/hero.png" class="base" width="170" height="179" alt="" />
+          <img src="./src/assets/vite.svg" class="vite" alt="Vite logo" />
+        </div>
+        <div>
+          <h1>Get started</h1>
+          <p>Edit <code>src/main.js</code> and save to test live reload</p>
+        </div>
+        <button type="button" class="counter">
+          <span>Count is</span>
+          <span class="counter-value" aria-live="polite">0</span>
+        </button>
+      </section>
+
+      <div class="ticks"></div>
+
+      <section id="next-steps">
+        <div id="docs">
+          <svg class="icon" role="presentation" aria-hidden="true">
+            <use href="./icons.svg#documentation-icon"></use>
+          </svg>
+          <h2>Documentation</h2>
+          <p>Learn the tools used in this project</p>
+          <ul>
+            <li>
+              <a href="https://vite.dev/" target="_blank" rel="noreferrer">
+                <img class="logo" src="./src/assets/vite.svg" alt="" />
+                Explore Vite
+              </a>
+            </li>
+            <li>
+              <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
+                JavaScript
+              </a>
+            </li>
+          </ul>
+        </div>
+        <div id="social">
+          <svg class="icon" role="presentation" aria-hidden="true">
+            <use href="./icons.svg#social-icon"></use>
+          </svg>
+          <h2>Connect with us</h2>
+          <p>Join the Vite community</p>
+          <ul>
+            <li>
+              <a href="https://github.com/vitejs/vite" target="_blank" rel="noreferrer">
+                <svg class="button-icon" role="presentation" aria-hidden="true">
+                  <use href="./icons.svg#github-icon"></use>
+                </svg>
+                GitHub
+              </a>
+            </li>
+            <li>
+              <a href="https://chat.vite.dev/" target="_blank" rel="noreferrer">
+                <svg class="button-icon" role="presentation" aria-hidden="true">
+                  <use href="./icons.svg#discord-icon"></use>
+                </svg>
+                Discord
+              </a>
+            </li>
+            <li>
+              <a href="https://x.com/vite_js" target="_blank" rel="noreferrer">
+                <svg class="button-icon" role="presentation" aria-hidden="true">
+                  <use href="./icons.svg#x-icon"></use>
+                </svg>
+                X.com
+              </a>
+            </li>
+            <li>
+              <a href="https://bsky.app/profile/vite.dev" target="_blank" rel="noreferrer">
+                <svg class="button-icon" role="presentation" aria-hidden="true">
+                  <use href="./icons.svg#bluesky-icon"></use>
+                </svg>
+                Bluesky
+              </a>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <div class="ticks"></div>
+      <section id="spacer"></section>
+    </main>
     <script type="module" src="/src/main.js"></script>
   </body>
 </html>

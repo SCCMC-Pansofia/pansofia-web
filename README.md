@@ -1,6 +1,12 @@
-# Vue 3 + Vite
+# Vanilla JavaScript + Vite
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+This project uses plain HTML, CSS, and JavaScript, with Vite for local development and production builds.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
-# testejuro
+## Getting started
+
+```sh
+npm install
+npm run dev
+```
+
+Create a production build with `npm run build`, or preview it locally with `npm run preview`.
