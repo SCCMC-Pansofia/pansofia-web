@@ -1,6 +1,21 @@
-# Vue 3 + Vite
+# Sebo Pansofia – Protótipo (Projeto Integrador ADS II)
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+Protótipo estático do sistema de cadastro e catalogação de mídias culturais, feito com **Vite** e publicado no **GitHub Pages**.
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
-# testejuro
+- Protótipo: _(colar link do GitHub Pages)_
+- Documentação (wiki): _(colar link da wiki)_
+
+## Rodar localmente
+```bash
+npm install
+npm run dev
+```
+
+## Publicar no GitHub Pages
+1. Suba este projeto para o repositório do grupo (branch `main`).
+2. No GitHub: **Settings → Pages → Source: GitHub Actions**.
+3. O workflow `.github/workflows/deploy.yml` publica automaticamente a cada push.
+4. O link será `https://SEU-USUARIO.github.io/NOME-DO-REPOSITORIO/`.
+
+## Estrutura
+Veja `Prototipo-e-Tecnologias.md` na wiki. Dados fictícios em `src/data.js`.
