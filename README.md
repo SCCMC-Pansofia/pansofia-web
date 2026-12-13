@@ -67,7 +67,6 @@ Requer [Node.js](https://nodejs.org/) 20 ou superior.
 ```bash
 git clone https://github.com/SCCMC-Pansofia/pansofia-web.git
 cd pansofia-web
-git checkout SCCMC_Pansofia.-Alpha
 npm install
 npm run dev
 ```
@@ -106,11 +105,9 @@ Abra o endereço mostrado no terminal. Como o `base` do Vite é `/pansofia-web/`
 
 ## Publicação (GitHub Pages)
 
-O deploy é automático a cada push na branch `SCCMC_Pansofia.-Alpha`, pelo workflow [`pages_vue.yml`](.github/workflows/pages_vue.yml). Também pode ser disparado manualmente na aba **Actions** (*Run workflow*).
+O deploy é automático a cada push na branch `main`, pelo workflow [`deploy.yml`](.github/workflows/deploy.yml). Também pode ser disparado manualmente na aba **Actions** (*Run workflow*).
 
-Em **Settings › Pages**, a fonte deve estar como **GitHub Actions**.
-
-> ⚠️ O workflow `deploy.yml` publica a partir da `main`. Enquanto os dois existirem, evite que ambos publiquem ao mesmo tempo, para que um deploy não sobrescreva o outro.
+Em **Settings › Pages**, a fonte deve estar como **GitHub Actions**. Em **Settings › Environments › github-pages**, a `main` precisa estar entre as branches autorizadas a publicar.
 
 ## Documentação
 
