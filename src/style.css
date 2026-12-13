@@ -173,7 +173,7 @@ details { border-top: 1px solid var(--borda); padding: .8rem 0; } summary { curs
 
 /* Acessibilidade e aviso */
 .a11y { position: fixed; right: 12px; top: 40%; display: flex; flex-direction: column; gap: 6px; z-index: 40; align-items: flex-end; }
-.a11y-btn { width: 42px; height: 42px; border: 0; border-radius: 8px; background: #1e4fa8; color: #fff; font-size: 1.2rem; cursor: pointer; } .a11y-btn.libras { background: #1e8fe1; }
+.a11y-btn { width: 42px; height: 42px; border: 0; border-radius: 8px; background: #1e4fa8; color: #fff; font-size: 1.2rem; cursor: pointer; display: grid; place-items: center; } .a11y-btn svg { width: 24px; height: 24px; display: block; } .a11y-painel button svg { width: 1.1em; height: 1.1em; flex: none; } .a11y-btn.libras { background: #1e8fe1; }
 .a11y-painel { background: #fff; color: #222; border-radius: 10px; box-shadow: 0 8px 30px #0005; overflow: hidden; width: 220px; } .a11y-painel[hidden] { display: none; }
 .a11y-painel button { display: flex; gap: .8rem; align-items: center; width: 100%; padding: .7rem 1rem; border: 0; border-bottom: 1px solid #eee; background: #fff; font: inherit; font-weight: 700; cursor: pointer; text-align: left; } .a11y-painel span { font-weight: 500; font-size: .85rem; }
 #aviso { position: fixed; bottom: 1rem; left: 50%; transform: translate(-50%, 150%); background: #2b1a17; color: #fff; padding: .7rem 1.2rem; border-radius: 999px; transition: transform .25s; z-index: 60; font-size: .85rem; } #aviso.visivel { transform: translate(-50%, 0); }

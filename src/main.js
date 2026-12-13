@@ -176,11 +176,11 @@ function acessibilidade() {
       <button data-a="menos">A- <span>Diminuir fonte</span></button>
       <button data-a="contraste">◐ <span>Alto contraste</span></button>
       <button data-a="escuro">☾ <span>Modo escuro</span></button>
-      <button data-a="links">🔗 <span>Destacar links</span></button>
+      <button data-a="links"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10.5 13.5a3.5 3.5 0 0 0 5 0l3-3a3.5 3.5 0 0 0-5-5l-1 1"/><path d="M13.5 10.5a3.5 3.5 0 0 0-5 0l-3 3a3.5 3.5 0 0 0 5 5l1-1"/></svg> <span>Destacar links</span></button>
       <button data-a="pausar">⊘ <span>Pausar animações</span></button>
     </div>
-    <button class="a11y-btn" data-a="abrir" aria-label="Opções de acessibilidade">♿</button>
-    <button class="a11y-btn libras" data-a="libras" aria-label="Libras (demonstrativo)">✋</button>`;
+    <button class="a11y-btn" data-a="abrir" aria-label="Opções de acessibilidade"><svg viewBox="0 0 24 24" width="24" height="24" fill="currentColor" aria-hidden="true" focusable="false"><circle cx="12" cy="4.8" r="2.1"/><path d="M5 8.4Q12 10.2 19 8.4" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round"/><path d="M9.2 8.9h5.6V20h-2.1v-5.2h-1.4V20H9.2z"/></svg></button>
+    <button class="a11y-btn libras" data-a="libras" aria-label="Libras (demonstrativo)"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5.8 7.4v5.8a6.2 6.2 0 0 0 12.4 0v-2.8h-2.5V6.4"/><path d="M9.3 5.2v5.6M12.5 4v6.8"/><path d="M10.6 17.8c0-2 1.1-3.2 3.2-3.2"/></svg></button>`;
   document.body.appendChild(w);
   w.addEventListener('click', (e) => {
     const a = e.target.closest('[data-a]')?.dataset.a;
